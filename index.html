@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>Pstyled AI — Fashion Psychology, Personalized</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="description" content="An MVP concept applying Yasmina Nessim's S.U.I.T.S. fashion-psychology framework to a personalized style assessment." />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cpath d='M24 6c0 2.6-2.2 2.8-2.2 5.4' stroke='%235B2333' stroke-width='2.6' fill='none' stroke-linecap='round'/%3E%3Cpath d='M24 12 L5 29 Q3 33 8 33.6 H40 Q45 33 43 29 Z' stroke='%235B2333' stroke-width='2.6' fill='none' stroke-linejoin='round' stroke-linecap='round'/%3E%3C/svg%3E" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Work+Sans:wght@300..700&display=swap" rel="stylesheet" />
+
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="app-shell">
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header">
+    <button class="brand" id="logoHome" aria-label="Pstyled AI — go to home">
+      <svg class="brand-mark" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M24 6c0 2.6-2.2 2.8-2.2 5.4"/>
+        <path d="M24 12 L5 29 Q3 33 8 33.6 H40 Q45 33 43 29 Z"/>
+      </svg>
+      <span class="brand-word">Pstyled <em>AI</em></span>
+    </button>
+    <nav class="site-nav" aria-label="Primary">
+      <button class="nav-link" data-nav="home">Home</button>
+      <button class="nav-link" data-nav="science">The Science</button>
+      <button class="nav-link nav-cta" data-nav="assessment">Take the Assessment</button>
+    </nav>
+    <button class="theme-toggle" data-theme-toggle aria-label="Switch to dark mode">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+    </button>
+  </header>
+
+  <main id="views">
+
+    <!-- ============ HOME VIEW ============ -->
+    <section class="view active" id="view-home">
+
+      <section class="hero">
+        <div class="hero-inner">
+          <p class="eyebrow">Pstyled AI · MVP Concept</p>
+          <h1 class="hero-title">Your wardrobe isn't decoration.<br>It's a <em>psychological tool.</em></h1>
+          <p class="hero-sub">A personalized style assessment built on the S.U.I.T.S. framework — <a href="https://www.pstyled.com/about" target="_blank" rel="noopener">Yasmina Nessim's</a> published fashion-psychology model linking what you wear to how you think, feel, and perform.</p>
+          <div class="hero-actions">
+            <button class="btn btn-primary" data-nav="assessment">Take the 10-Question Assessment</button>
+            <button class="btn btn-ghost" data-nav="science">See the science ↓</button>
+          </div>
+        </div>
+        <div class="hero-figure" aria-hidden="true">
+          <svg viewBox="0 0 320 320" class="hero-radial">
+            <circle cx="160" cy="160" r="150" class="ring ring-1"/>
+            <circle cx="160" cy="160" r="112" class="ring ring-2"/>
+            <circle cx="160" cy="160" r="74" class="ring ring-3"/>
+            <g class="pentagon-pts">
+              <circle cx="160" cy="24" r="5"/>
+              <circle cx="279" cy="108" r="5"/>
+              <circle cx="232" cy="252" r="5"/>
+              <circle cx="88" cy="252" r="5"/>
+              <circle cx="41" cy="108" r="5"/>
+            </g>
+          </svg>
+        </div>
+      </section>
+
+      <section class="strip">
+        <div class="strip-item"><span class="strip-num">$1.68B→$3.7B</span><span class="strip-label">projected AI personal-styling market, 2025–26<sup>1</sup></span></div>
+        <div class="strip-item"><span class="strip-num">37%</span><span class="strip-label">of personalization-software adoption share held by fashion — highest of any category<sup>2</sup></span></div>
+        <div class="strip-item"><span class="strip-num">150+</span><span class="strip-label">clients advised through 1:1 fashion-psychology sessions at pstyled since 2019<sup>3</sup></span></div>
+      </section>
+
+      <section class="section" id="view-science-anchor">
+        <p class="eyebrow center">The Science</p>
+        <h2 class="section-title center">Enclothed cognition, formalized.</h2>
+        <p class="section-lede center">
+          Researchers call it "enclothed cognition" — clothing measurably changes how we think and behave, not just how we look.
+          Yasmina Nessim, founder of <a href="https://www.pstyled.com/" target="_blank" rel="noopener">pstyled</a> and author of
+          <em>The Pursuit of the Power-Suit</em>, spent years turning that research into a working clinical model: the
+          <strong> S.U.I.T.S. framework</strong> — five pillars that explain why we dress the way we do, and how to use that
+          on purpose.<sup>4</sup>
+        </p>
+
+        <div class="pillars-grid">
+
+          <article class="pillar-card" data-pillar="expression">
+            <svg class="pillar-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21c2-6 5-9 9-13 1.5-1.5 4-1 4 1s.5 2.5-1 4c-4 4-7 7-13 9z"/><path d="M14 6l4 4"/></svg>
+            <span class="pillar-letter">S</span>
+            <h3>Self-Expression</h3>
+            <p>Clothing as identity — how what you wear communicates who you are, without a word.</p>
+          </article>
+
+          <article class="pillar-card" data-pillar="body">
+            <svg class="pillar-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="2.4"/><path d="M12 8v6M8 12l4 2 4-2M9 21l3-5 3 5"/></svg>
+            <span class="pillar-letter">U</span>
+            <h3>Understanding the Body</h3>
+            <p>Dressing from the body outward — comfort, movement, and body neutrality over reshaping to fit an ideal.</p>
+          </article>
+
+          <article class="pillar-card" data-pillar="emotion">
+            <svg class="pillar-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l2 6 4-12 2 6h6"/></svg>
+            <span class="pillar-letter">I</span>
+            <h3>Identifying &amp; Illustrating Emotions</h3>
+            <p>Using dress to name, process, and actively shift an emotional state — not just reflect one.</p>
+          </article>
+
+          <article class="pillar-card" data-pillar="goals">
+            <svg class="pillar-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.4"/><circle cx="12" cy="12" r="4.4"/><circle cx="12" cy="12" r="0.9" fill="currentColor"/></svg>
+            <span class="pillar-letter">T</span>
+            <h3>Targeting Goals</h3>
+            <p>Intentional dressing toward a specific outcome — confidence, focus, or performance, chosen on purpose.</p>
+          </article>
+
+          <article class="pillar-card pillar-card-wide" data-pillar="social">
+            <svg class="pillar-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="12" r="6"/><circle cx="15" cy="12" r="6"/></svg>
+            <span class="pillar-letter">S</span>
+            <h3>Social Unity</h3>
+            <p>Reading context and connection — dressing for the room and the relationship, not just the mirror.</p>
+          </article>
+
+        </div>
+
+        <p class="section-footnote">
+          Sources: <a href="https://www.pstyled.com/about" target="_blank" rel="noopener">pstyled.com</a>,
+          <a href="https://www.aucegypt.edu/cognitive-couture-introduction-fashion-and-human-behavior" target="_blank" rel="noopener">AUC — Cognitive Couture</a>,
+          <a href="https://egyptianstreets.com/2022/03/12/self-love-through-the-ritual-of-dress-meet-egypts-fashion-psychologist/" target="_blank" rel="noopener">Egyptian Streets</a>,
+          <a href="https://livedplacespublishing.com/book/isbn/9781916704787" target="_blank" rel="noopener">The Pursuit of the Power-Suit</a>.
+        </p>
+      </section>
+
+      <section class="section steps-section">
+        <p class="eyebrow center">How It Works</p>
+        <h2 class="section-title center">Three steps to your profile.</h2>
+        <div class="steps-grid">
+          <div class="step-card">
+            <span class="step-num">01</span>
+            <h3>Answer 10 questions</h3>
+            <p>Each one is mapped directly to a S.U.I.T.S. pillar — not a generic aesthetic quiz.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">02</span>
+            <h3>Get your profile</h3>
+            <p>One of five archetypes, visualized on a live pillar radar, with your dominant driver named.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">03</span>
+            <h3>See what fits — and why</h3>
+            <p>Curated pieces with a rationale grounded in the framework, plus a feedback loop to refine it.</p>
+          </div>
+        </div>
+        <div class="center" style="margin-top:var(--space-10)">
+          <button class="btn btn-primary" data-nav="assessment">Start Your Assessment</button>
+        </div>
+      </section>
+
+    </section>
+
+    <!-- ============ ASSESSMENT VIEW ============ -->
+    <section class="view" id="view-assessment">
+      <div class="card-shell" id="assessmentShell"></div>
+    </section>
+
+    <!-- ============ PROFILE VIEW ============ -->
+    <section class="view" id="view-profile">
+      <div class="card-shell" id="profileShell"></div>
+    </section>
+
+    <!-- ============ RECOMMENDATIONS VIEW ============ -->
+    <section class="view" id="view-recs">
+      <div class="card-shell wide" id="recsShell"></div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p><strong>Pstyled AI</strong> is an independent MVP concept exploring a potential product collaboration with
+      <a href="https://www.linkedin.com/in/yasmina-nessim-pstyled" target="_blank" rel="noopener">Yasmina Nessim</a>,
+      founder of <a href="https://www.pstyled.com/" target="_blank" rel="noopener">pstyled</a> and author of
+      <em>The Pursuit of the Power-Suit</em>. Not an official pstyled product — questions, profiles, and product
+      recommendations are illustrative placeholders for demonstration purposes.</p>
+  </footer>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
